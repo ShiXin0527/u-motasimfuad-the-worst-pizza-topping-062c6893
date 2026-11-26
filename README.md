@@ -4,11 +4,15 @@
 [![rank](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893/ShiXin0527/u-motasimfuad-the-worst-pizza-topping-062c6893/rank.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
 [![reward](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893/ShiXin0527/u-motasimfuad-the-worst-pizza-topping-062c6893/reward.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
 
-Prints a one-line comedy entry for the make.fun bounty “The Worst Pizza Topping”.
+A public service announcement about the worst thing anyone ever tried to put on a pizza — my entry for the make.fun bounty “The Worst Pizza Topping”.
 
-## The joke
+## The topping
 
-> The worst pizza topping is a pop-up ad for pineapple — it always shows up uninvited, nobody clicks it, and it still gets delivered.
+> Worst pizza topping? A Terms and Conditions checkbox — nobody wants it, everybody has to accept it, and it still shows up on every single slice. Extra small print, no extra charge.
+
+## How it works
+
+`main.py` holds the topping in one string and prints it. No arguments, no dependencies — just the complaint.
 
 ## Run it
 
