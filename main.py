@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
-"""Entry for make.fun bounty: The Worst Pizza Topping
+"""make.fun bounty entry: The Worst Pizza Topping.
 
-A tiny one-liner joke program. Run it and it prints the joke.
+A public service announcement about the worst thing
+anyone ever tried to put on a pizza. One line. No refunds.
 """
 
-JOKE = "The worst pizza topping is a pop-up ad for pineapple — it always shows up uninvited, nobody clicks it, and it still gets delivered."
+TOPPING = (
+    "Worst pizza topping? A Terms and Conditions checkbox — "
+    "nobody wants it, everybody has to accept it, and it still "
+    "shows up on every single slice. Extra small print, no extra charge."
+)
 
 
-def tell_joke():
-    """Return the one-line joke for this bounty."""
-    return JOKE
+def topping():
+    """Return the worst pizza topping, in one line."""
+    return TOPPING
 
 
 def main():
-    print(tell_joke())
+    print(topping())
 
 
 if __name__ == "__main__":
